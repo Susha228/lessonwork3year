@@ -1,0 +1,18 @@
+.card{
+    width: 30%;
+    height: 95%;
+    border: solid black;
+    background-color: white;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.orange {
+    background-color: orange;
+}

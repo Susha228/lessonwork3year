@@ -1,0 +1,17 @@
+.button{
+    width: 70px;
+    height: 70px;
+    border: solid black;
+}
+
+.red{
+    background-color: red;
+}
+
+.green{
+    background-color: green;
+}
+
+.orange{
+    background-color: orange;
+}

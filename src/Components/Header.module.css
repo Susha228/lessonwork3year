@@ -1,0 +1,9 @@
+.header{
+    width: 97%;
+    height: 90%;
+    border: solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 12px;
+}
